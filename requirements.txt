@@ -1,0 +1,7 @@
+streamlit
+gnews
+pandas
+plotly
+wordcloud
+matplotlib
+openpyxl
